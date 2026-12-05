@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Awards \& Honors
+title: Awards & Honors
 permalink: /awards/
 nav: true
 nav_order: 6
@@ -118,12 +118,14 @@ calendar: true
 
     <h2>Sigma Xi – The Scientific Research Honor Society (2026)</h2>
 
-    <p><strong>Elected Associate Member</strong></p>
+    <p><strong>Elected Associate Member through Nomination</strong></p>
 
     <p>
-      Elected as an Associate Member of Sigma Xi, an international,
-      multidisciplinary scientific research honor society for
-      researchers and engineers.
+      Nominated for membership in recognition of scholarly achievements
+      and contributions to the advancement of knowledge in experimental
+      high-energy physics. Sigma Xi is an international, multidisciplinary
+      scientific research honor society founded in 1886, bringing together
+      researchers and engineers whose work advances science and benefits society.
     </p>
 
     <p>
