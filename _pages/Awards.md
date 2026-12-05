@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Awards
+title: Awards \& Honors
 permalink: /awards/
 nav: true
 nav_order: 6
@@ -108,6 +108,30 @@ calendar: true
       class="img-fluid rounded z-depth-1"
       width="500px"
     %}
+
+  </div>
+
+</div>
+<div style="display: flex; align-items: center; margin-bottom: 60px;">
+
+  <div style="width: 70%; padding-right: 80px;">
+
+    <h2>Sigma Xi – The Scientific Research Honor Society (2026)</h2>
+
+    <p><strong>Elected Associate Member</strong></p>
+
+    <p>
+      Elected as an Associate Member of Sigma Xi, an international,
+      multidisciplinary scientific research honor society for
+      researchers and engineers.
+    </p>
+
+    <p>
+      <a href="https://www.sigmaxi.org/"
+         target="_blank" rel="noopener noreferrer">
+        Official website
+      </a>
+    </p>
 
   </div>
 
