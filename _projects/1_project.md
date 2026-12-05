@@ -84,23 +84,27 @@ category: work
   <div class="col-md-8">
 
     <p>
-    <strong>Production Database for the High-Granularity Timing Detector
-      for ATLAS HL-LHC</strong>
+    <strong>RECAST: A Framework for Reinterpreting Dark Photon Searches with the ATLAS Detector</strong>
     </p>
 
-    <p>
-      This project, carried out as my Qualification Authorship Project within
-      the ATLAS Collaboration, involved developing the initial MySQL production
-      database and web-based tools for managing High-Granularity Timing
-      Detector (HGTD) component data.
-    </p>
-
-    <p>
-      The infrastructure provides detector production tracking, quality-control
-      tools, and centralized data management for HGTD production activities
-      within the ATLAS Collaboration.
-    </p>
-
+     <p>
+  This project involved developing a RECAST workflow to reinterpret an
+  existing ATLAS mono-photon search in the context of dark photon
+  production from heavy Higgs boson decays in proton-proton collisions
+  at a centre-of-mass energy of 13 TeV. The reinterpretation considered
+  both gluon-gluon fusion (ggF) and vector-boson fusion (VBF) production
+  modes, using the full ATLAS Run-2 dataset corresponding to an
+  integrated luminosity of 139 fb<sup>-1</sup>.
+ </p>
+  <p>
+  The framework was used to reinterpret the existing ATLAS
+  mono-photon plus missing transverse momentum analysis and derive
+  exclusion limits on the heavy Higgs boson production cross-section
+  times branching ratio for masses ranging from 400 GeV to 3 TeV.
+  This work demonstrated how an existing ATLAS analysis could be
+  recast to explore additional new-physics scenarios without
+  repeating the full experimental analysis from scratch.
+  </p>
   </div>
 
   <!-- Project image -->
