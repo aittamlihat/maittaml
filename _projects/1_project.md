@@ -107,8 +107,8 @@ category: work
   <div class="col-md-4 text-center">
 
     {% include figure.liquid
-      path="assets/img/HGTD.webp"
-      title="ATLAS High-Granularity Timing Detector"
+      path="assets/img/RECAST.png"
+      title="RECAST: A framework for reinterpreting physics searches at the LHC"
       class="img-fluid rounded z-depth-1"
     %}
 
