@@ -4,7 +4,6 @@ title: About
 permalink: /
 subtitle: >
  <span style="color:#0d6efd;">
-   Malak Ait Tamlihat <br>
    Experimental High-Energy Physicist  <br>
    ATLAS Collaboration, CERN <br>
    Rabat, Morocco
@@ -14,10 +13,7 @@ profile:
   image: Malak.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    # Faculty of Sciences <br>
-    # Mohammed V University <br>
-    # Rabat, Morocco
-
+  
 # selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
