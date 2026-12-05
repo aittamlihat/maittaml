@@ -115,3 +115,42 @@ category: work
   </div>
 
 </div>
+
+<!-- PhD Project 3 -->
+<div class="row align-items-center mb-5">
+
+  <!-- Project description -->
+  <div class="col-md-8">
+
+    <p>
+    <strong>Production Database for the High-Granularity Timing Detector
+      for ATLAS HL-LHC</strong>
+    </p>
+
+    <p>
+      This project, carried out as my Qualification Authorship Project within
+      the ATLAS Collaboration, involved developing the initial MySQL production
+      database and web-based tools for managing High-Granularity Timing
+      Detector (HGTD) component data.
+    </p>
+
+    <p>
+      The infrastructure provides detector production tracking, quality-control
+      tools, and centralized data management for HGTD production activities
+      within the ATLAS Collaboration.
+    </p>
+
+  </div>
+
+  <!-- Project image -->
+  <div class="col-md-4 text-center">
+
+    {% include figure.liquid
+      path="assets/img/HGTD.webp"
+      title="ATLAS High-Granularity Timing Detector"
+      class="img-fluid rounded z-depth-1"
+    %}
+
+  </div>
+
+</div>
