@@ -106,7 +106,7 @@ calendar: true
     {% include figure.liquid
       path="assets/img/BreakthroughPrize.png"
       class="img-fluid rounded z-depth-1"
-      width="300px"
+      width="500px"
     %}
 
   </div>
