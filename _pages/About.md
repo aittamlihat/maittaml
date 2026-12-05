@@ -4,10 +4,9 @@ title: About
 permalink: /
 subtitle: >
  <span style="color:#0d6efd;">
-   Malak Ait Tamlihat, 
-   Experimental High-Energy Physicist
+   Malak Ait Tamlihat,  <br>
+   Experimental High-Energy Physicist  <br>
    ATLAS Collaboration, CERN
-   Ph.D. in Experimental High-Energy Physics
    Rabat, Morocco
  </span>
 profile:
@@ -32,10 +31,6 @@ social: true # includes social icons at the bottom of the page
 #   scrollable: true # adds a vertical scroll bar if there are more than 3 blog posts
 #   limit: 3
 ---
-# Malak Ait Tamlihat, Ph.D.
-
-**Experimental High-Energy Physicist | ATLAS Collaboration at CERN**
-
 My research focuses on experimental particle physics, precision measurements and searches for physics beyond the Standard Model at the Large Hadron Collider (LHC). I hold a Ph.D. in Experimental High-Energy Physics from Mohammed V University, Rabat, Morocco, and am a member of the ATLAS Collaboration at CERN.
 
 My doctoral research focused on light-by-light (γγ → γγ) scattering in ultra-peripheral Pb+Pb collisions at the LHC, using ATLAS Run-3 data collected in 2023. I played a leading role in the analysis, contributing to the development of the analysis framework, Monte Carlo simulation and validation, photon reconstruction and identification studies, event selection, background estimation, systematic uncertainty evaluation and statistical interpretation. I also served as the main analysis contact, coordinating analysis activities and contributing to the internal review and validation process within the ATLAS Collaboration.
