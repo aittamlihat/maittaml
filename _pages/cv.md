@@ -1,14 +1,11 @@
-
-
 ---
-layout: page
-title: CV
+layout: cv
 permalink: /cv/
+title: CV
 nav: true
 nav_order: 5
+cv_pdf: /assets/pdf/CV_Malak.pdf # you can also use external links here
+cv_format: rendercv # options: rendercv, jsonresume
+toc:
+  sidebar: left
 ---
-
-<a href="/assets/pdf/CV_Malak.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
-  <i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)
-</a>
-
