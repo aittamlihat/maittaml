@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Awards & Honors
-permalink: /awards/
+title: Outreach
+permalink: /Outreach/
 nav: true
 nav_order: 6
 calendar: true
