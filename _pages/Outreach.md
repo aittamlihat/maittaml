@@ -1,11 +1,10 @@
-
 ---
 layout: page
-title: Outreach
-permalink: /Outreach/
-description: Science outreach, particle physics education, and public engagement activities.
+title: Awards & Honors
+permalink: /awards/
 nav: true
 nav_order: 6
+calendar: true
 ---
 
 # Science Outreach and Public Engagement
