@@ -22,7 +22,15 @@ category: work
   <!-- Project description -->
   <div class="col-md-8">
 
-
+<p class="mt-3 mb-4">
+  <a href="{{ '/assets/pdf/PhD_Thesis.pdf' | relative_url }}"
+     target="_blank"
+     rel="noopener"
+     class="btn btn-outline-primary">
+    <i class="fas fa-file-pdf"></i>
+    Read Ph.D. Thesis (PDF)
+  </a>
+</p>
     <p>
   <strong>
     Measurement of Light-by-Light Scattering and Searches for Axion-Like
