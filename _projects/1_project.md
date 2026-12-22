@@ -25,7 +25,7 @@ category: work
 
 <p class="mt-3 mb-4">
   <a href="{{ '/_data/Thèse.pdf.zip' | relative_url }}"
-     download="PhD_Thesis.zip"
+     download="Thèse.pdf.zip"
      class="btn btn-outline-primary">
     <i class="fas fa-file-archive"></i>
     Download Ph.D. Thesis (ZIP)
