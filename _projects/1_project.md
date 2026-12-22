@@ -22,15 +22,16 @@ category: work
   <!-- Project description -->
   <div class="col-md-8">
 
+
 <p class="mt-3 mb-4">
-  <a href="{{ '/assets/pdf/Thèse.pdf.zip' | relative_url }}"
-     target="_blank"
-     rel="noopener"
+  <a href="{{ '/assets/pdf/These.pdf.zip' | relative_url }}"
+     download="PhD_Thesis.zip"
      class="btn btn-outline-primary">
-    <i class="fas fa-file-pdf"></i>
-    Read Ph.D. Thesis (PDF)
+    <i class="fas fa-file-archive"></i>
+    Download Ph.D. Thesis (ZIP)
   </a>
 </p>
+
     <p>
   <strong>
     Measurement of Light-by-Light Scattering and Searches for Axion-Like
