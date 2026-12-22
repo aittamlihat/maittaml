@@ -24,8 +24,8 @@ category: work
 
 
 <p class="mt-3 mb-4">
-  <a href="{{ '/assets/pdf/Thèse.pdf.zip' | relative_url }}"
-     download="Thèse.pdf.zip"
+  <a href="{{ '/assets/pdf/PhD_Thesis_Malak_Ait_Tamlihat.zip' | relative_url }}"
+     download="PhD_Thesis_Malak_Ait_Tamlihat.zip"
      class="btn btn-outline-primary">
     <i class="fas fa-file-archive"></i>
     Download Ph.D. Thesis (ZIP)
