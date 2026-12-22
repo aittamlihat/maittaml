@@ -23,7 +23,7 @@ category: work
   <div class="col-md-8">
 
 <p class="mt-3 mb-4">
-  <a href="{{ '/assets/pdf/PhD_Thesis.pdf' | relative_url }}"
+  <a href="{{ '/assets/pdf/Thèse.pdf.zip' | relative_url }}"
      target="_blank"
      rel="noopener"
      class="btn btn-outline-primary">
