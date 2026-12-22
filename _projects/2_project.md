@@ -11,7 +11,23 @@ category: work
   <!-- Description -->
   <div class="col-md-7">
     <h2>Study of Magnetic Monopoles with the KM3NeT-ORCA Neutrino Telescope</h2>
-
+   <!-- Master's thesis report link -->
+    <p class="mt-3">
+      <a href="{{ '/assets/pdf/Master_Project2020.pdf' | relative_url }}"
+         target="_blank" rel="noopener"
+         class="btn btn-outline-primary">
+        <i class="fas fa-file-pdf"></i>
+        Read Master's Thesis Report (PDF)
+      </a>
+    </p><!-- Master's thesis report link -->
+    <p class="mt-3">
+      <a href="{{ '/assets/pdf/Master_Project2020.pdf' | relative_url }}"
+         target="_blank" rel="noopener"
+         class="btn btn-outline-primary">
+        <i class="fas fa-file-pdf"></i>
+        Read Master's Thesis Report (PDF)
+      </a>
+    </p>
     <p>
       The KM3NeT Collaboration is developing a large-scale Cherenkov neutrino
       telescope deep underwater in the Mediterranean Sea. The ORCA
